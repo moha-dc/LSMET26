@@ -8,7 +8,9 @@
 * `git help commit` affiche le manuel de la commande `commit`.
 
 ## Créer un dépôt
-TODO: compléter avec les 2 façons de créer un dépôt localement
+
+* `git init` initialise un dépôt dans le répertoire courant.
+* `git clone https://github.com/svialuvsq/LSMET26.git` copie le dépôt et son historique dans un nouveau dossier `LSMET26`.
 
 ## Enregistrer les modifications pour la validation
 
