@@ -14,6 +14,9 @@
 
 ## Enregistrer les modifications pour la validation
 
+* `git add git-refcard.md` place la version actuelle du fichier dans l’index. Après une nouvelle modification, relancer la commande pour l’inclure.
+* `git restore --staged git-refcard.md` retire les changements de l’index en conservant les modifications locales.
+
 ## Consulter l'état des fichiers
 
 ## Examiner les changements
