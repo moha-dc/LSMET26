@@ -19,6 +19,9 @@
 
 ## Consulter l'état des fichiers
 
+* `git status` indique la branche courante et distingue les changements indexés, les changements non indexés et les fichiers non suivis.
+* `git status --short` affiche un résumé. Pour un fichier suivi, la première colonne décrit l’index et la seconde la copie de travail.
+
 ## Examiner les changements
 
 ## Créer une nouvelle version
