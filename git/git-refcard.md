@@ -1,4 +1,4 @@
-# Carte de référence pour `git`
+# Carte de référence pour 
 
 ## Obtenir de l'aide
 * [Site officiel](https://git-scm.com/)
