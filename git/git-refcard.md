@@ -22,6 +22,10 @@
 * `git status` indique la branche courante et distingue les changements indexés, les changements non indexés et les fichiers non suivis.
 * `git status --short` affiche un résumé. Pour un fichier suivi, la première colonne décrit l’index et la seconde la copie de travail.
 
-## Examiner les changements
+## Examiner les changements
+
+* `git diff` compare la copie de travail à l’index.
+* `git diff --cached` compare l’index au dernier commit.
+* Ajouter `-- git-refcard.md` à chaque commande pour limiter la comparaison à ce fichier.
 
 ## Créer une nouvelle version
