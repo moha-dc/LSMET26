@@ -6,6 +6,7 @@
 * [Pro Git en français](https://git-scm.com/book/fr/v2)
 * [Table des matières du guide de référence](https://git-scm.com/docs)
 * `git help commit` affiche le manuel de la commande `commit`.
+* bertone
 
 ## Créer un dépôt
 
