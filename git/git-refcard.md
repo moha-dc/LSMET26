@@ -29,3 +29,6 @@
 * Ajouter `-- git-refcard.md` à chaque commande pour limiter la comparaison à ce fichier.
 
 ## Créer une nouvelle version
+
+* `git commit -m "Ajoute les commandes de comparaison"` enregistre les changements indexés avec un message descriptif.
+* `git log --oneline` affiche l’identifiant abrégé et le titre de chaque commit.
